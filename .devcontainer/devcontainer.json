@@ -1,0 +1,1 @@
+{"build":{"context":"..","dockerfile":"../Dockerfile"},"customizations":{"vscode":{"extensions":["ms-vscode.vscode-json"]}},"name":"Kali Linux","postCreateCommand":"echo 'Kali Codespace 已就绪，试试 nmap -h'","remoteUser":"root"}
