@@ -1,0 +1,8 @@
+# Freqtrade 安装目录（官方代码，不进仓库）
+freqtrade-src/
+# Freqtrade 下载的行情数据 / 日志 / 回测结果（本地生成，不进仓库）
+freqtrade/user_data/data/
+freqtrade/user_data/logs/
+freqtrade/user_data/backtest_results/
+freqtrade/user_data/plot/
+*.log
